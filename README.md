@@ -1,15 +1,28 @@
-# Markdown vault
+# Vault Framework
 
-Keep the reasoning behind a decision, the evidence you used, and enough context to pick up unfinished work.
+This is a template of my take on the Google [Open Knowledge Format]([open-knowledge-format/open-knowledge-format](https://github.com/open-knowledge-format/open-knowledge-format)) (OKF) and Karpathy's [llm wiki]([llm-wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)). Obsidian is my primary platform for reading and composing my notes; the goal of this system is to provide AI agents a framework for working along side my notes.
 
-## Start a vault
+Below is an example of how a vault is expected to be organized. Beyond the root folders from the template - each subject of the vault should have it's own folder. This allows notes to be grouped by subject easily without over complicating the process. [inbox/](./inbox/) is a folder for quickly captures notes without worrying about immediate organization.
 
-On GitHub, choose **Use this template** → **Create a new repository**. Choose who can access your notes, then use Git to clone your new repository. The clone is your vault. Open the folder in any Markdown editor or as an Obsidian vault.
+```
+├── inbox/
+│   └── frontmatter.md
+├── templates/
+├── project-name/
+├── vault-guidelines/
+│   ├── organization.md
+│   └── frontmatter.md
+├── CONTRIBUTING.md
+└── README.md
+```
 
-Replace this setup section with the vault's purpose, what belongs here, and links to your subject folders as you add them.
+As the name implies, the [vault-guidelines](./vault-guidelines/) folder is where any guidelines, rules, and conventions should be documented. This is where any agent should be pointed at when they need to interact with the vault.
 
-## Keep notes
+Most of this template can be used as is. Files or file sections that should be updated to reflect the actual vault purposes will be set in {{double brackets}}. This section can be deleted.
+# {{Vault Name}}
 
-File a note under its subject, or put a quick capture in [inbox/](inbox/) to sort later. Start from a [note template](templates/) when one fits. Fill in the title and dates yourself or use Obsidian's core Templates command.
+What is the primary purpose and audience of this vault?
 
-The [guidelines](guidelines/README.md) cover filing, tags, and note properties. Edit them to suit your vault. Agents start with [AGENTS.md](AGENTS.md).
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) as a starting point for the general rules. See [vault-guidelines/](./vault-guidelines/) for the complete set of rules and conventions.
