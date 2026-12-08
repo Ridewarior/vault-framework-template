@@ -3,8 +3,6 @@ tags:
   - decision
 description: "Name the choice and its scope."
 decision_status: proposed
-date_created: "{{date}}"
-date_updated: "{{date}}"
 ---
 
 # {{title}}

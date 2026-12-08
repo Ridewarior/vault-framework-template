@@ -1,6 +1,6 @@
 ---
 tags:
-  - thought-bubbles
+  - thought-bubble
 ---
 
 # {{title}}

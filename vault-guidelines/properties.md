@@ -11,8 +11,8 @@ The table below provides a quick view of all of the properties in the vault. Fur
 | **Property**    | **Type** | **Requirement** |
 | --------------- | -------- | --------------- |
 | tags            | List     | Always          |
-| agent_edits     | Text     | Always          |
-| status          | Text     | Optional        |
+| agent_edits     | Text     | Optional        |
+| status          | Text     | Conditional     |
 | decision_status | Text     | Conditional     |
 | description     | Text     | Optional        |
 
@@ -32,13 +32,14 @@ The `agent_edits` property is a Text enum style property. It's job is to provide
 
 ## status
 
-A `status` property can live on any note, however, it will most typically live on notes related to work or projects whose items have a clear definition of "done".
+Project overviews must carry `status` so an agent can find active projects by looking for overviews with `status: active`. Other notes may use `status` when they track work with a clear definition of done.
 
-| `status`            | Meaning                                                              |
-| ------------------- | -------------------------------------------------------------------- |
-| `active` or omitted | The note is still a work in progress or the content isn't finalized. |
-| `done`              | The note is complete and shouldn't receive any further changes       |
-| `abandoned`         | The note was left incomplete on purpose.                             |
+| `status`    | Meaning                              |
+| ----------- | ------------------------------------ |
+| Omitted     | The note does not track work.        |
+| `active`    | The work is in progress.             |
+| `done`      | The work is complete.                |
+| `abandoned` | Work stopped before completion.      |
 
 ## decision_status
 
