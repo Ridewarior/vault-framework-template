@@ -1,0 +1,28 @@
+.markdown-preview-view pre,
+.markdown-preview-view code :not(pre) {
+  overflow-x: auto;
+  white-space: pre;
+}
+
+.markdown-rendered div > pre > code {
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.markdown-preview-view code[class*="lang"] {
+  overflow-x: auto;
+  white-space: pre;
+}
+
+/* Comment the top and uncomment this if you want scrollbars in editing mode
+.HyperMD-codeblock.HyperMD-codeblock-bg.cm-line {
+    overflow-x: auto;
+    word-wrap: normal;
+    white-space: nowrap;   
+}
+
+.HyperMD-codeblock.HyperMD-codeblock-begin.HyperMD-codeblock-begin-bg.HyperMD-codeblock-bg.cm-line {
+    padding-bottom: 0.6rem;
+}
+*/

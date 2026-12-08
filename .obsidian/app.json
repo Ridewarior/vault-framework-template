@@ -7,5 +7,7 @@
   "useMarkdownLinks": true,
   "newLinkFormat": "relative",
   "promptDelete": false,
-  "deleteUnlinkedAttachments": "always"
+  "deleteUnlinkedAttachments": "always",
+  "showLineNumber": false,
+  "showUnsupportedFiles": true
 }
