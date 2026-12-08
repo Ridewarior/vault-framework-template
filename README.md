@@ -10,8 +10,9 @@ Below is an example of how a vault is expected to be organized. Beyond the root 
 ├── templates/
 ├── project-name/
 ├── vault-guidelines/
-│   ├── organization.md
-│   └── frontmatter.md
+│   ├── properties.md
+│   ├── tags.md
+│   └── writing.md
 ├── CONTRIBUTING.md
 └── README.md
 ```
@@ -19,6 +20,7 @@ Below is an example of how a vault is expected to be organized. Beyond the root 
 As the name implies, the [vault-guidelines](./vault-guidelines/) folder is where any guidelines, rules, and conventions should be documented. This is where any agent should be pointed at when they need to interact with the vault.
 
 Most of this template can be used as is. Files or file sections that should be updated to reflect the actual vault purposes will be set in {{double brackets}}. This section can be deleted.
+
 # {{Vault Name}}
 
 What is the primary purpose and audience of this vault?

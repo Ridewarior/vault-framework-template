@@ -2,8 +2,6 @@
 tags:
   - research
 description: "Summarize this note."
-date_created: "{{date}}"
-date_updated: "{{date}}"
 ---
 
 # {{title}}

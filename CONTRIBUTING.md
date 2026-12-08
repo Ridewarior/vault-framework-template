@@ -36,7 +36,7 @@ Names should aim to be as concise as possible. Aim to use the least amount of wo
 
 ## Notes
 
-Notes should be created within the folder that is associated with their **type**. Always respect subject level rulings on note placement if any exist.
+Notes should be created within the folder that is associated with their **subject**. Always respect subject level rulings on note placement if any exist.
 
 Notes created via templates may retain the same file name as the template (without the dashes and suffix). This can be common for "sub-doc" style notes that play supporting roles more than they serve as independent notes.
 

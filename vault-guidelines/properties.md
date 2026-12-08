@@ -11,7 +11,7 @@ The table below provides a quick view of all of the properties in the vault. Fur
 | **Property**    | **Type** | **Requirement** |
 | --------------- | -------- | --------------- |
 | tags            | List     | Always          |
-| agent_edits     | Text     | Always          |
+| agent_edits     | Text     | Optional        |
 | status          | Text     | Optional        |
 | decision_status | Text     | Conditional     |
 | description     | Text     | Optional        |
