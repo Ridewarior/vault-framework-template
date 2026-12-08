@@ -17,7 +17,7 @@ Below is an example of how a vault is expected to be organized. Beyond the root 
 └── README.md
 ```
 
-As the name implies, the [vault-guidelines](./vault-guidelines/) folder is where any guidelines, rules, and conventions should be documented. This is where any agent should be pointed at when they need to interact with the vault.
+Agents working in the vault should start with [CONTRIBUTING.md](CONTRIBUTING.md). To recall context from an earlier session, scan the relevant subject folder and follow links from its notes. The [vault-guidelines](./vault-guidelines/) folder holds the detailed conventions.
 
 Most of this template can be used as is. Files or file sections that should be updated to reflect the actual vault purposes will be set in {{double brackets}}. This section can be deleted.
 
